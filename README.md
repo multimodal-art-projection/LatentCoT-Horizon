@@ -173,6 +173,7 @@ ___
 | **Soft Thinking: Unlocking the Reasoning Potential of LLMs in Continuous Concept Space** | arXiv | May 2025 | [Paper](https://arxiv.org/pdf/2505.15778) [Code](https://github.com/eric-ai-lab/Soft-Thinking) |
 | **SIM-CoT: Supervised Implicit Chain-of-Thought** | arXiv | Sep 2025 | [Paper](https://arxiv.org/pdf/2509.20317) [Code](https://github.com/InternLM/SIM-CoT) |
 | **SwiReasoning: Switch-Thinking in Latent and Explicit for Pareto-Superior Reasoning LLMs** | arXiv | Oct 2025 | [Paper](https://arxiv.org/pdf/2510.05069) [Code](https://github.com/sdc17/SwiReasoning) [Project](https://swireasoning.github.io/) |
+| **LEV: Thinking Fast and Deep with Looped Decision Models** | arXiv | Oct 2026 | [Paper](https://arxiv.org/abs/2610.20951) - [Code](https://github.com/OpenLAIR/lev) - [Project](https://openlair.github.io/lev/) |
 
 ##### ✨ Applications and Capabilities
 
